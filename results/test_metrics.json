@@ -1,0 +1,8 @@
+{
+  "selected_model": "Gaussian Naive Bayes",
+  "accuracy": 0.9954545454545455,
+  "macro_precision": 0.9958677685950413,
+  "macro_recall": 0.9954545454545454,
+  "macro_f1": 0.9954431533378901,
+  "n_test": 440
+}
